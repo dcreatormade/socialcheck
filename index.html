@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO: Primaire Meta Tags -->
+    <title>Social Media Autoriteit Scan | Is jouw content een Winstmotor?</title>
+    <meta name="description" content="Doe de gratis Autoriteit Scan voor MKB. Ontdek in 2 minuten of je social media strategie oplevert of geld kost. Geen vanity metrics, wel resultaat.">
+    <meta name="keywords" content="social media audit, mkb marketing, autoriteit scan, instagram strategie, linkedin strategie, content marketing scan">
+    <meta name="author" content="Jouw Naam / Bedrijf">
+    <meta name="robots" content="index, follow">
+
+    <!-- SOCIAL / GEO: Open Graph (LinkedIn, WhatsApp, Facebook) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jouwwebsite.nl/">
+    <meta property="og:title" content="Is je social media een Winstmotor of Kostenpost?">
+    <meta property="og:description" content="De meeste ondernemers posten in de leegte. Doe de check en krijg direct strategisch advies.">
+    <meta property="og:image" content="https://jouwwebsite.nl/social-share-image.jpg"> <!-- Voeg hier later een URL naar een screenshot toe -->
+
+    <!-- GEO: Structured Data (Schema.org) voor AI Zoekmachines -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Social Media Autoriteit Scan",
+      "url": "https://jouwwebsite.nl/",
+      "description": "Een interactieve audit tool voor MKB ondernemers om hun online autoriteit en social media ROI te meten.",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "All",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Jouw Bedrijf"
+      }
+    }
+    </script>
+    
+    <style>
+        /* --- 1. RESET & FONTS --- */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Spectral:wght@600;700&display=swap');
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            background-color: #000000;
+            color: #e5e7eb; /* Gray-200 */
+            font-family: 'Poppins', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+            padding: 1.5rem;
+            overflow-x: hidden;
+        }
+
+        ::selection {
+            background: #D0FF6B;
+            color: black;
+        }
+
+        /* --- 2. TYPOGRAPHY --- */
+        h1, h2, h3 {
+            font-family: 'Spectral', serif;
+            font-weight: 700;
+            color: white;
+            line-height: 1.1;
+        }
+
+        h1 { font-size: 3rem; margin-bottom: 2rem; }
+        h2 { font-size: 2.25rem; margin-bottom: 1rem; }
+        p { line-height: 1.6; color: #9ca3af; /* Gray-400 */ }
+        
+        .highlight { color: #D0FF6B; }
+        .underline-style { text-decoration: underline; text-decoration-color: #374151; text-underline-offset: 4px; color: #6b7280; }
+
+        @media (min-width: 640px) {
+            h1 { font-size: 4.5rem; }
+            p { font-size: 1.25rem; }
+        }
+
+        /* --- 3. COMPONENTS --- */
+        /* Logo */
+        .logo-container {
+            width: 100%;
+            max-width: 1024px;
+            display: flex;
+            justify-content: flex-start;
+            margin-bottom: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .logo-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            transition: opacity 0.3s;
+        }
+        .logo-btn:hover { opacity: 0.8; }
+        .logo-svg { width: 64px; height: 64px; }
+        @media (min-width: 640px) { .logo-svg { width: 96px; height: 96px; } }
+
+        /* Buttons */
+        .btn-neon {
+            background-color: #D0FF6B;
+            color: black;
+            font-weight: 600;
+            font-size: 1.125rem;
+            padding: 1rem 2.5rem;
+            border-radius: 0.5rem;
+            border: none;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .btn-neon:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 20px rgba(208, 255, 107, 0.6);
+        }
+
+        .btn-pulse { animation: pulse-glow 2s infinite; }
+
+        .btn-text {
+            background: none;
+            border: none;
+            color: #4b5563;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 3rem;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            transition: color 0.2s;
+        }
+        .btn-text:hover { color: #D0FF6B; }
+
+        /* Cards */
+        .card-dark {
+            background-color: #111111;
+            border: 1px solid #222222;
+            border-radius: 0.75rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+            width: 100%;
+        }
+
+        .option-btn {
+            width: 100%;
+            text-align: left;
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            border-radius: 0.5rem;
+            background-color: #111111;
+            border: 1px solid #222222;
+            color: #d1d5db;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: flex;
+            align-items: start;
+            gap: 1rem;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.125rem;
+            font-weight: 300;
+        }
+
+        .option-btn:hover {
+            border-color: rgba(208, 255, 107, 0.5);
+        }
+
+        .option-btn .circle {
+            width: 1.25rem;
+            height: 1.25rem;
+            border-radius: 50%;
+            border: 1px solid #4b5563;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 0.25rem;
+            flex-shrink: 0;
+        }
+
+        .option-btn:hover .circle { border-color: #D0FF6B; }
+        .option-btn:hover .dot { background-color: #D0FF6B; opacity: 1; }
+        
+        .dot {
+            width: 0.625rem;
+            height: 0.625rem;
+            border-radius: 50%;
+            background-color: #D0FF6B;
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+
+        /* Progress Bar */
+        .progress-container {
+            width: 100%;
+            height: 4px;
+            background-color: #222;
+            border-radius: 9999px;
+            margin-bottom: 2.5rem;
+            overflow: hidden;
+        }
+        .progress-bar {
+            height: 100%;
+            background: linear-gradient(to right, #824082, #09006C);
+            transition: width 0.5s ease-out;
+        }
+
+        /* Tags */
+        .tag {
+            display: inline-block;
+            margin-bottom: 2rem;
+            padding: 0.375rem 1rem;
+            border-radius: 9999px;
+            border: 1px solid rgba(208, 255, 107, 0.3);
+            background-color: rgba(208, 255, 107, 0.05);
+            color: #D0FF6B;
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        /* --- 4. LAYOUT SECTIONS --- */
+        .screen {
+            display: none; /* Hidden by default */
+            width: 100%;
+            max-width: 48rem; /* max-w-3xl */
+            flex-direction: column;
+            justify-content: center;
+            min-height: 60vh;
+            opacity: 0;
+            transition: opacity 0.6s ease-out;
+        }
+
+        .screen.active {
+            display: flex;
+            animation: fadeIn 0.6s forwards;
+        }
+
+        .result-grid {
+            display: grid;
+            gap: 3rem;
+            max-width: 64rem; /* max-w-5xl */
+            width: 100%;
+        }
+        @media (min-width: 768px) {
+            .result-grid { grid-template-columns: 1fr 1fr; }
+        }
+
+        /* --- 5. ANIMATIONS --- */
+        @keyframes pulse-glow {
+            0% { box-shadow: 0 0 0 0 rgba(208, 255, 107, 0.4); }
+            70% { box-shadow: 0 0 0 15px rgba(208, 255, 107, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(208, 255, 107, 0); }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .spinner {
+            width: 6rem;
+            height: 6rem;
+            border-top: 2px solid #D0FF6B;
+            border-right: 2px solid transparent;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 2rem auto;
+            opacity: 0.8;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- LOGO HEADER -->
+    <div class="logo-container">
+        <button class="logo-btn" onclick="app.reset()" aria-label="Ga terug naar start">
+            <svg class="logo-svg" viewBox="0 0 127 126" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M117.609 106.664C122.795 106.664 127 110.816 127 115.938C127 121.061 122.795 125.214 117.609 125.214C112.424 125.214 108.22 121.061 108.22 115.938C108.22 110.816 112.424 106.664 117.609 106.664ZM94.4434 12.0059C103.737 18.2791 110.726 26.8263 114.965 37.2061L25.8789 125.203H0V105.295L94.4434 12.0059ZM118.087 47.3086C119.136 52.1187 119.679 57.2271 119.679 62.6016C119.679 100.699 92.7418 125.203 50.4385 125.203H39.2285L118.087 47.3086ZM50.4385 0C63.9761 0 75.9401 2.52771 85.9512 7.20801L0 92.1084V46.6377L47.2158 0H50.4385ZM0 33.4512V0H33.8652L0 33.4512Z" fill="url(#paint0_linear_logo)"/>
+                <defs>
+                    <linearGradient id="paint0_linear_logo" x1="63.5" y1="0" x2="63.5" y2="125.214" gradientUnits="userSpaceOnUse">
+                        <stop stop-color="#824082"/>
+                        <stop offset="1" stop-color="#09006C"/>
+                    </linearGradient>
+                </defs>
+            </svg>
+        </button>
+    </div>
+
+    <!-- SCREENS -->
+    
+    <!-- 1. LANDING -->
+    <div id="screen-landing" class="screen active" style="text-align: center; align-items: center;">
+        <div class="tag">Autoriteit Scan 2026</div>
+        <h1>Is je social media een <span class="highlight">Winstmotor</span> of een <span class="underline-style">Kostenpost</span>?</h1>
+        <p style="margin-bottom: 3rem; max-width: 36rem;">Veel ondernemers posten wel, maar bouwen niets op. Doe de Autoriteit Scan en ontdek in 2 minuten of je merk staat als een huis, of dat je zendt in de leegte.</p>
+        
+        <button class="btn-neon btn-pulse" onclick="app.start()">
+            Start de Scan
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </button>
+        
+        <p style="margin-top: 2rem; font-size: 0.75rem; color: #4b5563;">Gebaseerd op data van 2026. 100% gratis en vrijblijvend.</p>
+    </div>
+
+    <!-- 2. QUIZ -->
+    <div id="screen-quiz" class="screen">
+        <div class="progress-container">
+            <div id="progress-bar" class="progress-bar" style="width: 0%"></div>
+        </div>
+        
+        <div style="margin-bottom: 2.5rem;">
+            <span id="question-number" style="color: #D0FF6B; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; display: block; margin-bottom: 0.75rem;">VRAAG 1 / 3</span>
+            <h2 id="question-title">Titel</h2>
+            <p id="question-text" style="font-size: 1.25rem; font-weight: 300;">Vraag tekst</p>
+        </div>
+
+        <div id="options-container">
+            <!-- Options injected by JS -->
+        </div>
+    </div>
+
+    <!-- 3. LOADING -->
+    <div id="screen-loading" class="screen" style="text-align: center; align-items: center;">
+        <div class="spinner"></div>
+        <h2 style="font-size: 1.875rem;">Resultaat Berekenen</h2>
+        <p id="loading-text" style="color: #D0FF6B; font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase;">Analyseren van Merk-Autoriteit...</p>
+    </div>
+
+    <!-- 4. RESULT -->
+    <div id="screen-result" class="screen" style="max-width: 100%;">
+        <div class="result-grid">
+            <!-- Result Card -->
+            <div class="card-dark" style="padding: 2.5rem; border-left: 4px solid #D0FF6B;">
+                <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 2rem;">
+                    <div style="font-family: 'Spectral', serif; font-weight: 700; font-size: 3.75rem; line-height: 1; color: white;">
+                        <span id="score-display">0</span><span style="font-size: 1.5rem; color: #4b5563; font-family: 'Poppins', sans-serif; font-weight: 300; margin-left: 0.25rem;">/100</span>
+                    </div>
+                    <div id="result-icon">
+                        <!-- Icon injected by JS -->
+                    </div>
+                </div>
+
+                <h2 id="result-headline" style="margin-bottom: 1.25rem;">Headline</h2>
+                <p id="result-text" style="margin-bottom: 2rem;">Resultaat tekst</p>
+
+                <div style="background-color: #1a1a1a; padding: 1.25rem; border-radius: 0.25rem; border: 1px solid #333;">
+                    <span style="color: #D0FF6B; font-weight: 700; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; display: block; margin-bottom: 0.5rem;">Strategisch Advies</span>
+                    <p id="result-advice" style="font-size: 0.875rem; margin-bottom: 0;">Advies tekst</p>
+                </div>
+            </div>
+
+            <!-- Conversion Column -->
+            <div style="display: flex; flex-direction: column; justify-content: center; padding-left: 1rem;">
+                <h3 style="font-size: 2.25rem; margin-bottom: 1.5rem;">Wil je van je social media een <span class="highlight">Winstmotor</span> maken?</h3>
+                <p style="margin-bottom: 2.5rem; font-weight: 300;">Ik help ondernemers om hun 'offline status' te vertalen naar online autoriteit. Geen dansjes, geen gedoe. Wel <span style="color: white; font-weight: 500;">'Cinematic' content</span> die converteert.</p>
+
+                <div style="display: flex; flex-direction: column; gap: 1.25rem;">
+                    <button class="btn-neon" style="justify-content: center;">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
+                        Plan een Strategisch Gesprek
+                    </button>
+                    
+                    <div style="display: flex; align-items: center; justify-content: center; gap: 0.5rem; color: #4b5563; font-size: 0.875rem;">
+                        <div style="width: 6px; height: 6px; border-radius: 50%; background-color: #D0FF6B; animation: pulse-glow 2s infinite;"></div>
+                        Beperkt aantal plekken beschikbaar voor Q1 2026
+                    </div>
+                </div>
+
+                <button class="btn-text" onclick="app.reset()">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+                    Scan opnieuw doen
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- LOGIC SCRIPT -->
+    <script>
+        const app = {
+            state: {
+                step: 'landing',
+                currentQuestion: 0,
+                answers: [],
+                score: 0
+            },
+            
+            data: {
+                questions: [
+                    {
+                        title: "Video Kwaliteit",
+                        question: "Eerlijk over je video-content: hoe kom je nu over?",
+                        options: [
+                            { label: "Ik doe nog niets met video.", score: 0 },
+                            { label: "Losse filmpjes met mijn telefoon, voelt vaak wat amateuristisch.", score: 40 },
+                            { label: "Gelikte bedrijfsvideo's, maar het voelt als reclame.", score: 60 },
+                            { label: "Cinematic & Authentiek. Ik straal de autoriteit uit die ik offline ook heb.", score: 100 }
+                        ]
+                    },
+                    {
+                        title: "Strategie & Consistentie",
+                        question: "Hoe bepaal je wat je plaatst?",
+                        options: [
+                            { label: "Als ik toevallig tijd of inspiratie heb (zelden).", score: 20 },
+                            { label: "Ik volg braaf een contentkalender, maar het voelt als 'moeten'.", score: 50 },
+                            { label: "Documenting over Creating. Ik deel mijn proces en visie strategisch.", score: 100 }
+                        ]
+                    },
+                    {
+                        title: "Het Rendement",
+                        question: "Wat levert het je nu concreet op?",
+                        options: [
+                            { label: "Vooral likes van vrienden en familie.", score: 30 },
+                            { label: "Af en toe een lead, maar niet voorspelbaar.", score: 60 },
+                            { label: "Het is mijn #1 Winstmotor. Klanten komen 'voorverkocht' binnen.", score: 100 }
+                        ]
+                    }
+                ]
+            },
+
+            // --- NAVIGATION ---
+            showScreen: (screenId) => {
+                document.querySelectorAll('.screen').forEach(el => {
+                    el.classList.remove('active');
+                    el.style.display = 'none'; // Ensure display is gone before fade in
+                });
+                
+                const activeScreen = document.getElementById(screenId);
+                activeScreen.style.display = (screenId === 'screen-result') ? 'block' : 'flex';
+                
+                // Small delay to allow CSS transition to catch the display change
+                setTimeout(() => {
+                    activeScreen.classList.add('active');
+                }, 10);
+            },
+
+            start: () => {
+                app.state.step = 'quiz';
+                app.renderQuiz();
+                app.showScreen('screen-quiz');
+            },
+
+            reset: () => {
+                app.state = { step: 'landing', currentQuestion: 0, answers: [], score: 0 };
+                app.showScreen('screen-landing');
+            },
+
+            // --- QUIZ LOGIC ---
+            renderQuiz: () => {
+                const qIndex = app.state.currentQuestion;
+                const qData = app.data.questions[qIndex];
+                
+                // Update Progress
+                const progressPct = ((qIndex + 1) / app.data.questions.length) * 100;
+                document.getElementById('progress-bar').style.width = `${progressPct}%`;
+                
+                // Update Text
+                document.getElementById('question-number').innerText = `VRAAG ${qIndex + 1} / ${app.data.questions.length}`;
+                document.getElementById('question-title').innerText = qData.title;
+                document.getElementById('question-text').innerText = qData.question;
+                
+                // Render Options
+                const container = document.getElementById('options-container');
+                container.innerHTML = '';
+                
+                qData.options.forEach(opt => {
+                    const btn = document.createElement('button');
+                    btn.className = 'option-btn';
+                    btn.onclick = () => app.handleAnswer(opt.score);
+                    btn.innerHTML = `
+                        <div class="circle"><div class="dot"></div></div>
+                        <span>${opt.label}</span>
+                    `;
+                    container.appendChild(btn);
+                });
+            },
+
+            handleAnswer: (score) => {
+                app.state.answers.push(score);
+                
+                if (app.state.currentQuestion < app.data.questions.length - 1) {
+                    app.state.currentQuestion++;
+                    // Small delay for UI feel
+                    setTimeout(app.renderQuiz, 250);
+                } else {
+                    app.calculateResult();
+                }
+            },
+
+            calculateResult: () => {
+                const total = app.state.answers.reduce((a, b) => a + b, 0);
+                app.state.score = Math.round((total / 300) * 100);
+                app.startLoading();
+            },
+
+            // --- LOADING SEQUENCE ---
+            startLoading: () => {
+                app.showScreen('screen-loading');
+                const texts = [
+                    "Analyseren van Merk-Autoriteit...",
+                    "Berekenen van Conversie-Gap...",
+                    "Benchmarken met marktstandaard..."
+                ];
+                let i = 0;
+                const textEl = document.getElementById('loading-text');
+                
+                const interval = setInterval(() => {
+                    i++;
+                    if (i < texts.length) {
+                        textEl.innerText = texts[i];
+                    } else {
+                        clearInterval(interval);
+                        app.showResult();
+                    }
+                }, 1500);
+            },
+
+            // --- RESULT LOGIC ---
+            showResult: () => {
+                const score = app.state.score;
+                let content = {};
+                
+                // Icons (SVG strings)
+                const icons = {
+                    alert: `<svg class="w-12 h-12 mb-4 text-red-500" style="color:#ef4444; width:3rem; height:3rem;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>`,
+                    zap: `<svg class="w-12 h-12 mb-4 text-yellow-500" style="color:#eab308; width:3rem; height:3rem;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>`,
+                    check: `<svg class="w-12 h-12 mb-4 text-[#D0FF6B]" style="color:#D0FF6B; width:3rem; height:3rem;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>`
+                };
+
+                if (score <= 50) {
+                    content = {
+                        headline: "Risico Analyse: Je bent onzichtbaar.",
+                        icon: icons.alert,
+                        text: "Je levert vakwerk, maar online ziet niemand dat. In 2026 betekent onzichtbaarheid dat je irrelevant wordt. Je concurrenten met een slechter product winnen, puur op zichtbaarheid.",
+                        advice: "Stop met 'af en toe posten'. Je hebt een systeem nodig."
+                    };
+                } else if (score <= 80) {
+                    content = {
+                        headline: "Kostenpost Alert: Je maakt Ruis, geen Resultaat.",
+                        icon: icons.zap,
+                        text: "Je bent druk, maar niet effectief. Je content ziet eruit als dertien-in-een-dozijn. Je verspilt tijd aan 'contentkalenders' die niemand boeien. Je mist de Cinematic Factor die vertrouwen wekt.",
+                        advice: "Gooi je kalender weg. Start met het documenteren van je expertise."
+                    };
+                } else {
+                    content = {
+                        headline: "Je bent een Marktleider.",
+                        icon: icons.check,
+                        text: "Je bent goed bezig. De volgende stap is schalen met AI en Automations.",
+                        advice: "Optimaliseer je funnel voor maximale schaalbaarheid."
+                    };
+                }
+
+                document.getElementById('score-display').innerText = score;
+                document.getElementById('result-icon').innerHTML = content.icon;
+                document.getElementById('result-headline').innerText = content.headline;
+                document.getElementById('result-text').innerText = content.text;
+                document.getElementById('result-advice').innerText = content.advice;
+
+                app.showScreen('screen-result');
+            }
+        };
+    </script>
+</body>
+</html>
